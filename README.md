@@ -1,4 +1,5 @@
-# Industrial-Bad-Ice-Cream
+# Industrial-Bad-Ice-Cream 
+orgestdema58@gmail.com 
 Este es mi proyecto secundario, el cual consiste en replicar todo el contenido del juego original y expandirlo con una aventura original, además de mejorar algunos detalles
 Es compatible con GMS1.4 en adelante
 
